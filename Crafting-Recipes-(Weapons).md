@@ -1,4 +1,4 @@
-This page is for documenting all player-crafted weapons.
+This page is for documenting all player-crafted weapons. If a level requirement is not specified, the crafting recipe is available as soon as the forge is unlocked (starting at Level 25).
 
 ## Starcutter Beam
 
@@ -18,10 +18,11 @@ Alternatively, can be obtained by making one out of 2 Starcutter Beams and 1 Lar
 
 ![image](https://github.com/user-attachments/assets/63b3586a-eee6-4082-91e1-ceb02aa9056e)
 
-Crafted using 1 Korath Detainer, 1 Ion Cannon, and 1 Shield Disruptor Turret
+Crafted using 1 Korath Detainer, 1 Ion Cannon, and 1 Shield Disruptor Turret.
 
 ## Centipede Devastator
 
 ![image](https://github.com/user-attachments/assets/444088e1-091f-4a1d-8dda-892d52307513)
 
 Crafted using 2 Thorax Cannons, 2 Enhancer Nodes, and 1 Huge Turret Base.
+Unlocked at Level 35.
