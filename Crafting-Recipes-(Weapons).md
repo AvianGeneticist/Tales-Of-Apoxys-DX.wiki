@@ -14,11 +14,38 @@ Alternatively, can be obtained by breaking a Starcutter Turret down into 2 Beams
 Crafted using 1 Dual Sunbeam Turret and 2 Husk-Slices.
 Alternatively, can be obtained by making one out of 2 Starcutter Beams and 1 Large Turret Base.
 
+## Proton Undulator Cannon
+
+![image](https://github.com/user-attachments/assets/855ecb5f-a1ad-44ce-aaee-86aa1f4b81c9)
+
+Crafted using 1 Proton Gun and 2 Ka'het Annihilators.
+Alternatively, can be obtained by breaking a Proton Undulator Turret into 4 Cannons and 1 Huge Turret Base.
+
+## Proton Undulator Turret
+
+![image](https://github.com/user-attachments/assets/d04e55eb-64f9-4b16-972b-477a54bf2259)
+
+Crafted using 4 Proton Guns and 4 Ka'het Annihilator Turrets.
+Unlocked at Level 35.
+Alternatively, can be obtained by making one out of 4 Proton Undulator Cannons and 1 Huge Turret Base.
+
+## Rampager Battery
+
+![image](https://github.com/user-attachments/assets/970674bb-0472-4a1c-a117-82b8c9792876)
+
+Crafted using 1 Pug Seeker, 10 Thrasher Cannons, and 5 Link Nodes.
+
 ## Multi-Disruptor
 
 ![image](https://github.com/user-attachments/assets/63b3586a-eee6-4082-91e1-ceb02aa9056e)
 
 Crafted using 1 Korath Detainer, 1 Ion Cannon, and 1 Shield Disruptor Turret.
+
+## Weft Barrage
+
+![image](https://github.com/user-attachments/assets/f3bae26f-b1a2-4168-8ce5-a2fa4306fe5c)
+
+Crafted using 12 Locust Blasters, 5 Pulse Cannons, and 1 Jump Drive.
 
 ## Centipede Devastator
 
@@ -26,3 +53,9 @@ Crafted using 1 Korath Detainer, 1 Ion Cannon, and 1 Shield Disruptor Turret.
 
 Crafted using 2 Thorax Cannons, 2 Enhancer Nodes, and 1 Huge Turret Base.
 Unlocked at Level 35.
+
+## Sanctuary Beam
+
+![image](https://github.com/user-attachments/assets/a142393b-94c0-45f0-a51f-f1f227bc8b38)
+
+Crafted using 2 Heavy Anti-Missile Turrets and 2 Warder Anti-Missiles.
