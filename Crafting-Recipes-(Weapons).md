@@ -1,5 +1,7 @@
 This page is for documenting all player-crafted weapons. If a level requirement is not specified, the crafting recipe is available as soon as the forge is unlocked (starting at Level 25).
 
+# Flexible Weapons
+
 ## Starcutter Beam
 
 ![image](https://github.com/user-attachments/assets/5eddc361-8c3a-4a94-a81c-1aa103d5f461)
@@ -29,6 +31,8 @@ Crafted using 4 Proton Guns and 4 Ka'het Annihilator Turrets.
 Unlocked at Level 35.
 Alternatively, can be obtained by making one out of 4 Proton Undulator Cannons and 1 Huge Turret Base.
 
+# Guns Only
+
 ## Rampager Battery
 
 ![image](https://github.com/user-attachments/assets/970674bb-0472-4a1c-a117-82b8c9792876)
@@ -40,6 +44,8 @@ Crafted using 1 Pug Seeker, 10 Thrasher Cannons, and 5 Link Nodes.
 ![image](https://github.com/user-attachments/assets/63b3586a-eee6-4082-91e1-ceb02aa9056e)
 
 Crafted using 1 Korath Detainer, 1 Ion Cannon, and 1 Shield Disruptor Turret.
+
+# Turrets Only
 
 ## Weft Barrage
 
