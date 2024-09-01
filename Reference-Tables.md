@@ -2,7 +2,7 @@ Many tables/spreadsheets were used in the creation of Tales of Apoxys DX to ensu
 
 NOTE: If you are NOT interested in spoiling yourself, I HIGHLY advise not looking at these spreadsheets.
 
-## [EXP Table](https://docs.google.com/spreadsheets/d/1bU1VHeHXpGmWL2KrFdk0YaWK_5-fA8s1nRajmajT6xQ/edit?usp=sharing)
+## [EXP Table](https://docs.google.com/spreadsheets/d/111-gRbKRYTUIIP9W2Wgp4wPciOY-o3v9vElCFPVzMoU/edit?usp=sharing)
 
 This table showcases how much EXP it takes to get to each new level.
 
