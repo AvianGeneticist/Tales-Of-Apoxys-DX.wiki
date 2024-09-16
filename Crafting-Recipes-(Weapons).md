@@ -62,6 +62,12 @@ Alternatively, can be obtained by making one out of 3 Multi-Disruptors and 1 Hug
 
 # Guns Only
 
+## Dragonsbreath Battery
+
+![image](https://github.com/user-attachments/assets/2f4914f9-d725-4c39-9946-e58c6fae2171)
+
+Crafted using a Dragonflame Cannon, 2 Double Plasma Cores, and 12 Thermal Repeaters.
+
 ## Rampager Battery
 
 ![image](https://github.com/user-attachments/assets/970674bb-0472-4a1c-a117-82b8c9792876)
